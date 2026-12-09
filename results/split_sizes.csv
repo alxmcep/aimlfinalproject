@@ -1,0 +1,7 @@
+bin,train,validation,test
+recycle,3691,657,2821
+compost,742,133,264
+landfill,2113,366,1486
+TOTAL crops,6546,1156,4571
+images,6546,1156,4571
+item classes,9,9,9
