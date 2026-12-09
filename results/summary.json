@@ -1,0 +1,14 @@
+{
+  "dataset": "6,546 train / 1,156 val / 4,571 test crops, 9 item classes, 3 bins",
+  "best_bin_model": "Transfer: efficientnet_b0 frozen (setup A: item -> bin)",
+  "bin_accuracy_test": 0.9834,
+  "bin_macro_precision_test": 0.9777,
+  "recycle_precision_test": 0.9946,
+  "best_item_model": "Transfer: efficientnet_b0 frozen",
+  "item_accuracy_test": 0.9383,
+  "target_bin_85%": "MET",
+  "target_item_70%": "MET",
+  "device": "cpu",
+  "backbone": "efficientnet_b0",
+  "fine_tuned": false
+}
